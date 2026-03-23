@@ -463,6 +463,32 @@ export default function SettingsPage() {
                                             <span style={{ color: 'var(--text-tertiary)', fontSize: 18 }}>→</span>
                                         </div>
                                     </div>
+
+                                    <div
+                                        className="card card-interactive"
+                                        onClick={() => router.push('/settings/data-deletion')}
+                                        id="link-data-deletion"
+                                    >
+                                        <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
+                                            <div style={{
+                                                width: 48, height: 48, borderRadius: 12,
+                                                background: 'var(--error-soft)',
+                                                display: 'flex', alignItems: 'center', justifyContent: 'center',
+                                                fontSize: 24, flexShrink: 0,
+                                            }}>
+                                                🗑️
+                                            </div>
+                                            <div style={{ flex: 1 }}>
+                                                <div style={{ fontWeight: 600, fontSize: 15, marginBottom: 4 }}>
+                                                    Exclusão de Dados
+                                                </div>
+                                                <div style={{ fontSize: 13, color: 'var(--text-secondary)' }}>
+                                                    Instruções para remover seus dados e atividades
+                                                </div>
+                                            </div>
+                                            <span style={{ color: 'var(--text-tertiary)', fontSize: 18 }}>→</span>
+                                        </div>
+                                    </div>
                                 </div>
                             </div>
                         )}
